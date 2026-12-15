@@ -4,24 +4,7 @@ E-commerce platform for rebuilt, refurbished and upcycled electronics.
 
 > **Status:** backend API, customer storefront (`frontend/`) and admin panel (`admin-panel/`) are implemented and tested together. Payments are **sandbox only**. See [Not implemented yet](#not-implemented-yet).
 
-## What exists today
-
-| Area | State |
-|---|---|
-| PostgreSQL schema + migrations + seed | Done (`database/`) |
-| Auth (register, login, roles `customer` / `admin` / `super_admin`) | Done. bcrypt (cost 12), JWT, role re-checked from the DB on every request |
-| Products, categories, search/filter/sort/pagination | Done |
-| Server-side cart, addresses | Done |
-| Checkout / orders (transactional, stock-safe), cancel + restock + refund | Done |
-| Payment abstraction | Done. Only a **sandbox** provider exists; it moves no money |
-| Reviews (verified purchase), moderation | Done |
-| Support tickets + admin replies | Done |
-| Admin: stats, customers, orders, payments, audit log, health | Done |
-| Redis | Optional cache for categories + health probe |
-| Customer storefront (`frontend/`, Next.js 14, port 3000) | Done: catalog, product pages, cart, checkout, account, orders, reviews, support |
-| Admin panel (`admin-panel/`, Next.js 14, port 3001) | Done: dashboard, products, categories, orders, customers, payments, reviews, support, health + audit log |
-| Docker Compose (Postgres, Redis, API) | Written; **not run** (no Docker in the build environment) |
-| Tests | 8 unit + 13 API end-to-end tests (backend) and 66 end-to-end checks through both Next.js apps; all pass against real Postgres |
+|
 
 ## Architecture
 
